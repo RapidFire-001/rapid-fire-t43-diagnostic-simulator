@@ -45,4 +45,12 @@ Save a baseline drive before making a change. End the live session before using 
 
 Use 64-bit Windows 10 or 11 with [Microsoft .NET Framework 4.8](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48) or later and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/). [View the connection window](connect.png). The optional J2534 connection uses the x64 driver from [OBDX Pro Manager](https://obdxpro.com/downloads/).
 
-© 2026 RapidFire. All rights reserved. Third-party names belong to their respective owners.
+## Copyright and support
+
+Select **Copyright & support** in the connection window or the copyright line at the bottom of the dashboard to view the [in-app panel](copyright.png). The panel includes the version, contact details and a shortcut to the owner guide.
+
+If you downloaded 1.0.0 before the panel was added, close the app and run the current installer or extract the new portable ZIP into a fresh folder. Both editions still display version 1.0.0. The updated checksums above identify the corrected downloads.
+
+For help, email [Rapid Fire Software Support](mailto:support@rapidfiresoftware.net) with the connection type and any error message. Please omit personal information.
+
+Copyright © 2026 RapidFire. All rights reserved. Third-party names belong to their respective owners. Third-party software retains its own licences, supplied in the Licenses folder.
