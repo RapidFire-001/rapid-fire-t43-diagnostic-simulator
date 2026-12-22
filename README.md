@@ -44,3 +44,5 @@ Save a baseline drive before making a change. End the live session before using 
 ## Windows requirements
 
 Use 64-bit Windows 10 or 11 with [Microsoft .NET Framework 4.8](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48) or later and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/). [View the connection window](connect.png). The optional J2534 connection uses the x64 driver from [OBDX Pro Manager](https://obdxpro.com/downloads/).
+
+© 2026 RapidFire. All rights reserved. Third-party names belong to their respective owners.
