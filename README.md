@@ -1,6 +1,6 @@
 # Rapid Fire T43 Diagnostic Simulator
 
-**Version 1.0.0 update** — Gear selection now shows Park, Reverse, Neutral or Drive separately from the TCM gear code in new logs on supported T43s. Use the slider beside **Play** to review a shift at 0.25×, 0.5×, 1×, 2×, 5× or 10×.
+**Version 1.0.0 update** — Gear selection now checks the TCM range and switch pattern automatically. Direct OBDX Pro GT connections can also cross-check CAN broadcasts. Park, Reverse, Neutral and Drive appear separately from the TCM gear code. Replay speed ranges from 0.25× to 10×.
 
 [Download the Windows installer](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-x64.msi) · [Portable ZIP](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-portable-x64.zip) · [Owner guide](Owner-Guide.pdf) · [File checksums](SHA256SUMS.txt)
 
@@ -25,7 +25,9 @@ The app selects from 25 T43 software profiles. A controller must return a recogn
 
 ## Read the selector
 
-Compare **Selector** with the vehicle display while parked. A TCM gear code of 1 can appear in Park or Neutral. The dashboard checks the range and switch pattern when available. A missing, changing, unrecognised or conflicting signal can show **Unknown**. Some manual ranges may appear as Drive. Use the vehicle display to confirm the selected range.
+Leave **Auto** selected for normal use. For a known **24294926** hybrid, choose **Hybrid** to use the **24267577** diagnostic profile for that session. The log keeps the reported OS and the selected profile. Matching readings alone cannot identify a hybrid.
+
+Compare **Selector** with the vehicle display while parked. A TCM gear code of 1 can appear in Park or Neutral. The source line shows which readings agree. **CAN estimate only** means the primary broadcast was stable while both diagnostic values were absent. Conflicting, changing or unrecognised signals show **Unknown**. Some manual ranges may appear as Drive. J2534 uses diagnostic replies only. Always use the vehicle display to confirm the range.
 
 Earlier logs, the built-in example and the offline simulator show **Not recorded** for selector position. Use the updated dashboard to reopen new CSVs. The speed slider changes playback only.
 
@@ -57,7 +59,7 @@ Use 64-bit Windows 10 or 11 with [Microsoft .NET Framework 4.8](https://dotnet.m
 
 Select **Copyright & support** in the connection window or the copyright line at the bottom of the dashboard to view the [in-app panel](copyright.png). The panel includes the version, contact details and a shortcut to the owner guide.
 
-Already on 1.0.0? Close the app and run the updated MSI under the same Windows account, or extract the new portable ZIP into a fresh folder. The version stays at 1.0.0. Open **Example** and look for the **Speed** slider beside **Play** to identify this update. Your saved drives are separate from the application folder.
+Already on 1.0.0? Close the app and run the updated MSI under the same Windows account, or extract the new portable ZIP into a fresh folder. The version stays at 1.0.0. Look for **24294926 diagnostics** in the connection window to identify this update. Your saved drives are separate from the application folder.
 
 For help, email [Rapid Fire Software Support](mailto:support@rapidfiresoftware.net) with the connection type and any error message. Please omit personal information.
 
