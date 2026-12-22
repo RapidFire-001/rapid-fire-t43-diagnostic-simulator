@@ -1,6 +1,6 @@
 # Rapid Fire T43 Diagnostic Simulator
 
-Record a T43 transmission drive, review a shift and try the dashboard offline on a Windows PC.
+**Version 1.0.0 update** — Gear selection now shows Park, Reverse, Neutral or Drive separately from the TCM gear code in new logs on supported T43s. Use the slider beside **Play** to review a shift at 0.25×, 0.5×, 1×, 2×, 5× or 10×.
 
 [Download the Windows installer](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-x64.msi) · [Portable ZIP](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-portable-x64.zip) · [Owner guide](Owner-Guide.pdf) · [File checksums](SHA256SUMS.txt)
 
@@ -13,7 +13,7 @@ Record a T43 transmission drive, review a shift and try the dashboard offline on
 
 ## Get started
 
-Get the Windows x64 installer or the portable ZIP from **Releases**. The installer adds the app and the owner guide to your Start menu. For the portable edition, extract the complete folder before opening the application. The release is unsigned.
+Get the Windows x64 installer or the portable ZIP from **Releases**. The installer adds the app and the owner guide to your Start menu. Leave **Create a desktop shortcut** ticked to add a desktop icon, or clear it for Start menu only. For the portable edition, extract the complete folder before opening the application. The release is unsigned.
 
 Select **Example** to play the built-in simulated drive without an adapter. Choose **Shift quality**, open **Marks** and jump to the marker at 6.4 seconds to see the gear, ratio and torque at that point. Open **Help** for the [illustrated owner guide](Owner-Guide.pdf).
 
@@ -22,6 +22,14 @@ Select **Example** to play the built-in simulated drive without an adapter. Choo
 While parked, connect a powered **OBDX Pro GT** over USB, Bluetooth Classic or Wi-Fi. Close any other application using the adapter. Choose **Check GT** on a direct connection, then **Connect**. An optional x64 OBDX Pro J2534 driver route is also available.
 
 The app selects from 25 T43 software profiles. A controller must return a recognised ID to start recording. Available channels vary by software. A pressure command represents a target, and unavailable readings are left blank.
+
+## Read the selector
+
+Compare **Selector** with the vehicle display while parked. A TCM gear code of 1 can appear in Park or Neutral. The dashboard checks the range and switch pattern when available. A missing, changing, unrecognised or conflicting signal can show **Unknown**. Some manual ranges may appear as Drive. Use the vehicle display to confirm the selected range.
+
+Earlier logs, the built-in example and the offline simulator show **Not recorded** for selector position. Use the updated dashboard to reopen new CSVs. The speed slider changes playback only.
+
+If the selector reading is missing or unexpected, close the dashboard and try the [optional Selector Capture ZIP](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Selector-Capture-1.0.0-x64.zip) while parked. It listens for two candidate CAN messages and saves a local ZIP. It needs no manual markers. Keep vehicle data off public issues.
 
 ## Review a drive
 
@@ -49,7 +57,7 @@ Use 64-bit Windows 10 or 11 with [Microsoft .NET Framework 4.8](https://dotnet.m
 
 Select **Copyright & support** in the connection window or the copyright line at the bottom of the dashboard to view the [in-app panel](copyright.png). The panel includes the version, contact details and a shortcut to the owner guide.
 
-If you downloaded 1.0.0 before the panel was added, close the app and run the current installer or extract the new portable ZIP into a fresh folder. Both editions still display version 1.0.0. The updated checksums above identify the corrected downloads.
+Already on 1.0.0? Close the app and run the updated MSI under the same Windows account, or extract the new portable ZIP into a fresh folder. The version stays at 1.0.0. Open **Example** and look for the **Speed** slider beside **Play** to identify this update. Your saved drives are separate from the application folder.
 
 For help, email [Rapid Fire Software Support](mailto:support@rapidfiresoftware.net) with the connection type and any error message. Please omit personal information.
 
