@@ -37,7 +37,7 @@ Compare **Selector** with the vehicle display while parked. A TCM gear code of 1
 
 Earlier logs, the built-in example and the offline simulator show **Not recorded** for selector position. Use the updated dashboard to reopen new CSVs. The speed slider changes playback only.
 
-If the selector reading is missing or unexpected, close the dashboard and try the [optional Selector Capture ZIP](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Selector-Capture-1.0.0-x64.zip) while parked. It listens for two candidate CAN messages and saves a local ZIP. It needs no manual markers. Keep vehicle data off public issues.
+If the selector reading is missing or unexpected, compare it with the vehicle display while parked. Check the source line and **Gaps**. If the discrepancy persists, end the session and contact support. Keep your log private.
 
 ## Review a drive
 
