@@ -1,4 +1,4 @@
-2b11812d9c92349ea34fc1107fb141034ed2bbee5a2a4184a16dbabe16033ada  Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-portable-x64.zip
-4ca5d17ef1906781cfe9ec81710b10c5ad44f0b2db1266ac24dd39a45d7c7808  Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-x64.msi
-82f8335e7005653b374fd91ab9f5d5d758109853345d8fc37f771418bbfd6de4  Rapid-Fire-T43-Diagnostic-Simulator-Owner-Guide.pdf
+9b796a43406dfe236c9fd4f2f2fd1c08e180a558288953c97927f54d9536026a  Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-portable-x64.zip
+91f4f73f6d329fc99259bbcc7f626061774329023d09eb92c4333194b31ae5a6  Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-x64.msi
+d7e6a57ac3cf44b7315291c32ecbc7a818cbf8ab3b8d371f677662e7a692e2fe  Rapid-Fire-T43-Diagnostic-Simulator-Owner-Guide.pdf
 85a8137c0a24a987b89f12a9055ddf039fbca5a063af58ec7ad6bc4672e6e610  Rapid-Fire-T43-Selector-Capture-1.0.0-x64.zip

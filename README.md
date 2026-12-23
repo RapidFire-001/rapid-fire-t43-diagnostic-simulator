@@ -25,7 +25,7 @@ The app selects from 25 T43 software profiles. A controller must return a recogn
 
 ## Read the selector
 
-Leave **Auto** selected for normal use. For a known **24294926** hybrid, choose **Hybrid** to use the **24267577** diagnostic profile for that session. The log keeps the reported OS and the selected profile. Matching readings alone cannot identify a hybrid.
+Leave **Diagnostic profile** on **Auto** for normal use. Choose **Hybrid / Cross-OS** only if you know your setup supports it. The setting applies to one session. The log keeps the controller’s reported OS and records the profile choice separately.
 
 Compare **Selector** with the vehicle display while parked. A TCM gear code of 1 can appear in Park or Neutral. The source line shows which readings agree. **CAN estimate only** means the primary broadcast was stable while both diagnostic values were absent. Conflicting, changing or unrecognised signals show **Unknown**. Some manual ranges may appear as Drive. J2534 uses diagnostic replies only. Always use the vehicle display to confirm the range.
 
@@ -45,7 +45,7 @@ Recording starts automatically. **Mark** saves a moment in the drive. **End live
 
 ## Offline simulator
 
-For a fresh offline simulation, choose **Simulated car** and select your own complete 2 MiB T43 image for OS 24267577. Firmware is not included. Live logging and the built-in example do not require a firmware file.
+For a fresh offline simulation, choose **Simulated car** and select your own complete 2 MiB T43 image for the OS shown in the file picker. Firmware is not included. Live logging and the built-in example do not require a firmware file.
 
 ## Using the app alongside TunerPro
 
@@ -59,7 +59,7 @@ Use 64-bit Windows 10 or 11 with [Microsoft .NET Framework 4.8](https://dotnet.m
 
 Select **Copyright & support** in the connection window or the copyright line at the bottom of the dashboard to view the [in-app panel](copyright.png). The panel includes the version, contact details and a shortcut to the owner guide.
 
-Already on 1.0.0? Close the app and run the updated MSI under the same Windows account, or extract the new portable ZIP into a fresh folder. The version stays at 1.0.0. Look for **24294926 diagnostics** in the connection window to identify this update. Your saved drives are separate from the application folder.
+Already on 1.0.0? Close the app and run the updated MSI under the same Windows account, or extract the new portable ZIP into a fresh folder. The version stays at 1.0.0. Look for **Diagnostic profile** in the connection window to identify this update. Your saved drives are separate from the application folder.
 
 For help, email [Rapid Fire Software Support](mailto:support@rapidfiresoftware.net) with the connection type and any error message. Please omit personal information.
 
