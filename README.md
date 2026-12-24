@@ -2,7 +2,9 @@
 
 **Version 1.0.0 update** — Hybrid / Cross-OS now lets you search all 25 T43 reference profiles. Auto remains the default. The redesigned eight-page owner guide covers profile selection, pressure commands and replay.
 
-[Download the Windows installer](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-x64.msi) · [Portable ZIP](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-portable-x64.zip) · [Owner guide](Owner-Guide.pdf) · [File checksums](SHA256SUMS.txt)
+[Download the Windows installer](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-x64.msi) · [Portable ZIP](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-portable-x64.zip) · [Owner guide](Owner-Guide.pdf) · [File checksums](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/SHA256SUMS.txt)
+
+**Checksum note:** The Windows 1.0.0 downloads were refreshed after the tag was created. Use the SHA-256 manifest attached to the release, not the checksum file in the original tagged source snapshot. If the downloaded file does not match the release-attached manifest, stop and leave it blocked.
 
 > **Microsoft Edge download notice**  
 > Version 1.0.0 is unsigned. Edge or Windows SmartScreen may flag a new download because it has little download history. A reputation warning alone does not mean a virus was detected. Microsoft Defender found no threats when the release downloads and extracted app were scanned before publication. No scan can guarantee safety.  
