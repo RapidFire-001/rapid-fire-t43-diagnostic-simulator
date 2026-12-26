@@ -4,6 +4,8 @@
 
 [Download the Windows installer](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-x64.msi) · [Portable ZIP](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-portable-x64.zip) · [Owner guide](Owner-Guide.pdf) · [File checksums](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator/releases/download/v1.0.0/SHA256SUMS.txt)
 
+[Application licence](LICENSE.txt) · Free for **personal, private, non-commercial use only**. Business use requires separate written permission from Rapid Fire. Third-party licences and your rights in your own files remain unchanged.
+
 **Checksum note:** The Windows 1.0.0 downloads were refreshed after the tag was created. Use the SHA-256 manifest attached to the release, not the checksum file in the original tagged source snapshot. If the downloaded file does not match the release-attached manifest, stop and leave it blocked.
 
 > **Microsoft Edge download notice**  
@@ -73,4 +75,4 @@ Select **Copyright & support** in the connection window or the copyright line at
 
 For help, email [Rapid Fire Software Support](mailto:support@rapidfiresoftware.net) with the connection type and any error message. Please omit personal information.
 
-Copyright © 2026 RapidFire. All rights reserved. Third-party names belong to their respective owners. Third-party software retains its own licences, supplied in the Licenses folder.
+Copyright © 2026 Rapid Fire. All rights reserved. Third-party names belong to their respective owners. Third-party software retains its own licences, supplied in the Licenses folder.

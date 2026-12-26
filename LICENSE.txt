@@ -1,0 +1,61 @@
+Rapid Fire T43 Diagnostic Simulator for Windows
+Personal use licence
+
+Copyright (c) 2026 Rapid Fire. All rights reserved.
+
+Scope
+-----
+These proprietary terms cover only the software and documentation that Rapid
+Fire owns in Rapid Fire T43 Diagnostic Simulator for Windows. Rapid Fire
+reserves all rights in its own work except those granted below. Third-party
+material is governed by its own terms.
+
+Personal and private use only
+-----------------------------
+You may download, install and use the compiled application and its
+documentation free of charge for your own personal, private, non-commercial
+use only. You may make private backup copies. Keep copyright and licence
+notices intact.
+
+This licence does not permit business or commercial use. This includes use
+on behalf of a business or as part of a service for customers, even if no
+separate fee is charged for the application. Business or commercial use
+requires separate written permission from Rapid Fire.
+
+This licence does not grant permission to sell, repackage, publish or
+redistribute Rapid Fire material, whether modified or unmodified. Please
+share the official download link so others can obtain their own copy.
+
+Existing rights
+---------------
+These terms do not limit rights granted by applicable law, by the GitHub
+Terms of Service for public repositories or by any applicable third-party
+licence. They do not grant access to private Rapid Fire source code, build
+scripts or development history.
+
+Third-party rights
+------------------
+Third-party components retain their own copyright, licence terms and
+notices. Their licences take precedence for their respective material.
+Nothing in these terms restricts the rights granted by those licences,
+including rights that apply to the combined work.
+
+See the Licenses folder supplied with the Windows application for
+third-party notices.
+
+Your files
+----------
+These terms do not change ownership of vehicle files, calibration files,
+definitions, drive logs and other user data. You remain free to use your own
+data in other tools. Obtain any permissions required for third-party files
+separately.
+
+Warranty and liability
+----------------------
+Rapid Fire provides its material as is, without express or implied warranty
+to the extent permitted by law. To that extent, Rapid Fire accepts no
+liability for loss or damage arising from use of the material. Nothing here
+excludes or limits any right, guarantee or remedy that cannot lawfully be
+excluded or limited.
+
+Contact Rapid Fire at support@rapidfiresoftware.net.
