@@ -6,6 +6,8 @@
 
 [Application licence](LICENSE.txt) · Free for **personal, private, non-commercial use only**. Business use requires separate written permission from Rapid Fire. Third-party licences and your rights in your own files remain unchanged.
 
+Both the installer and the portable ZIP include LICENSE.txt in the application folder.
+
 **Checksum note:** The Windows 1.0.0 downloads were refreshed after the tag was created. Use the SHA-256 manifest attached to the release, not the checksum file in the original tagged source snapshot. If the downloaded file does not match the release-attached manifest, stop and leave it blocked.
 
 > **Microsoft Edge download notice**  
